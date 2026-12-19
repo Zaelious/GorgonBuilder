@@ -22,7 +22,7 @@ Guidelines:
 - Customer hands-on testing is required only where marked.
 - Out-of-scope discoveries go to `Known_Issues_And_Followups.md`.
 - Stateful Rotation/DPS simulation begins in the **next ticket series after T0021**, after the per-ability engine is validated.
-- **Roadmap update (2026-11-06):** Ticket numbers are stable IDs, not execution order. **T0018 merged via PR #52; T0019 is under implementation review**, followed by T0020, T0020-F1 and T0021 release. Defer T0017 A/B comparison and T0016 Character Statistics/Defensive Engine until after T0021, with T0016 last. Neither deferred feature is a requirement for T0018–T0021.
+- **Roadmap update (2026-11-06):** Ticket numbers are stable IDs, not execution order. **T0018 and T0019 merged via PRs #52 and #53; T0020 merged via PR #54 on 2026-12-18, staging acceptance pending**, followed by T0020-F1 and T0021 release. Defer T0017 A/B comparison and T0016 Character Statistics/Defensive Engine until after T0021, with T0016 last. Neither deferred feature is a requirement for T0018–T0021.
 
 ## Verification Classes
 
@@ -1433,7 +1433,7 @@ T0008-F1, T0010-F1 and T0010-F2 are customer-accepted and merged UI follow-ups. 
 
 ## T0020 — Accounts, Personal Build Library, Save/Share UI and Profiles
 
-**Queue / Status:** Implemented on `feature/t0020-accounts-save-share-ui` (2026-11-07) per the product-owner kickoff update; awaiting owner review, merge and manual staging deployment for hands-on acceptance. Not merged; T0020-F1 not started. Full requirements: [Issue #49](https://github.com/Zaelious/GorgonBuilder/issues/49). Verification: [T0020_Verification.md](T0020_Verification.md).
+**Queue / Status:** Squash-merged 2026-12-18 via [PR #54](https://github.com/Zaelious/GorgonBuilder/pull/54), commit `aabf40595623d6d1247fc1c3daf804eee9bac327`, after architect review and owner authorization to proceed to testing. Owner-controlled manual staging deployment and customer hands-on acceptance are still pending; T0020-F1 not started. Full requirements: [Issue #49](https://github.com/Zaelious/GorgonBuilder/issues/49). Verification: [T0020_Verification.md](T0020_Verification.md).
 **Complexity:** High. **Verification:** Customer hands-on with two accounts/incognito and mobile.
 
 **Goal:** Add user-friendly signup/login, owner profile/My Builds, permanent Save/Update/Delete, public/unlisted/private visibility and link sharing, and independent build copying into an account.
