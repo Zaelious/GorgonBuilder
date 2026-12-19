@@ -2,7 +2,7 @@
 
 Date: 2026-11-07. Issue: [#49](https://github.com/Zaelious/GorgonBuilder/issues/49) (including the 2026-11-07 product-owner kickoff update). Branch: `feature/t0020-accounts-save-share-ui`, based on `main` at `e607a29` (T0019, PR #53).
 
-**Status: implemented, awaiting owner review. Not merged, not deployed.** T0020-F1 (Search Builds) was not started.
+**Status (2026-12-18): squash-merged via [PR #54](https://github.com/Zaelious/GorgonBuilder/pull/54) at `aabf40595623d6d1247fc1c3daf804eee9bac327` for staging acceptance.** Reviewed final PR head passed CI, but manual staging deployment and hosted customer verification are still pending. T0020-F1 (Search Builds) was not started.
 
 ## What the owner gets
 
@@ -84,11 +84,11 @@ One existing test in `src/features/mods/ModPlanner.test.tsx` asserted (twice) th
 
 The staging workflow deploys **only from `main`** by design, and PR previews have no account backend (they show the guest planner only). This PR therefore cannot be tried with real sign-in until:
 
-1. You review this PR (code, screenshots, this document) and approve merging it into `main`.
+1. Completed: PR #54 was reviewed, authorized for staging testing and merged into `main` on 2026-12-18.
 2. In GitHub → **Actions** → **T0019 staging (manual approval only)** → **Run workflow** on `main`, then approve its protected environment steps as you did for T0019. No migration is pending for T0020 (the workflow should report none).
 3. Confirm `https://gorgonbuilder-staging.zbailouz7.workers.dev/api/health` shows `environment: staging, database: ok`.
 
-The agent did not merge, deploy, change secrets or touch production.
+The implementation agent did not deploy, change secrets or touch production. The architect subsequently merged PR #54 on 2026-12-18; the owner-controlled staging rollout has not been initiated by the architect.
 
 ## Owner staging acceptance — click by click (no DevTools)
 
